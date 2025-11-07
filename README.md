@@ -1,2 +1,1 @@
-# forpis-for-birthday-ka-aghel-
-kado ulang tahun dari nakss forpis for ka aghel🥳
+maaf ya kaa telat kirim sehari... tbh udah buat dari 50 tahun yang lalu... tapi lupa kirim🎁
